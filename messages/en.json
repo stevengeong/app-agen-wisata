@@ -1,0 +1,177 @@
+{
+  "Home": {
+    "heroTitle": "Explore Flores",
+    "title1": "Explore the Magic of",
+    "title2": "Flores Nature",
+    "subtitle": "From the ancient charm of Komodo in Labuan Bajo to the magical village above the clouds, Wae Rebo. We design your perfect dream journey.",
+    "buttonView": "View Tour Packages",
+    "buttonConsult": "Free Consultation (WA)",
+    "whyTitle": "Why Choose Our Travel Agency?",
+    "whySubtitle": "We are committed to providing comfort and an unforgettable vacation experience.",
+    "feat1Title": "Safe & Trusted",
+    "feat1Desc": "Complete legality and experienced local guides native to Flores.",
+    "feat2Title": "Best Price",
+    "feat2Desc": "Premium facilities with highly competitive price offers.",
+    "feat3Title": "5 Star Facilities",
+    "feat3Desc": "Our choice of top Labuan Bajo boat fleets and premium accommodations."
+  },
+  "Navbar": { 
+    "home": "Home", 
+    "about": "About Us", 
+    "packages": "Tour Packages",
+    "blog": "Blog",
+    "Blog": {
+    "title": "Blog Floresta Tour"
+      }
+  },
+  "Footer": {
+    "agencyName": "Floresta Tour",
+    "home": "Home",
+    "packages": "Tour Packages",
+    "terms": "Terms & Conditions"
+  },
+  "Packages": {
+    "title": "Exciting Tour Packages",
+    "subtitle": "Explore your dream destination with our best services.",
+    "detail": "View Details"
+  },
+  "PackagesDetail": {
+    "deskripsi_label": "Description",
+    "fasilitas_label": "Included Facilities",
+    "rute_label": "Itinerary",
+    "pickup_label": "Pickup Point",
+    "harga_label": "Starting price",
+    "tombol_pesan": "Book via WhatsApp",
+    "nama_label": "Your Name",
+    "placeholder_nama": "Enter your name",
+    "negara_label": "Country of Origin",
+    "placeholder_negara": "Enter your country",
+    "pesan_wa_label_negara": "*Country of Origin:*",
+    "error_pesan": "Please fill in your name and country first!",
+    "pesan_wa": "Hello Floresta Tour, I am %nama% and I would like to book the %paket% package. Price: %harga%. Is it still available?",
+    "total_harga_label": "Total Price",
+    "jumlah_orang_label": "Number of People",
+    "label_jumlah": "Number of People",
+    "label_total": "Total Cost",
+    
+    "1": {
+      "nama": "Labuan Bajo Tour 3D2N",
+      "harga": "IDR 3,500,000",
+      "harga_dasar": 3500000,
+      "deskripsi": "Enjoy the beauty of Padar Island, meet the Komodo dragons, and snorkel at Pink Beach.",
+      "fasilitas": ["Premium tour boat", "Professional local guide", "Snorkeling equipment", "Meals & Drinks"],
+      "pickup": "Komodo Airport (LBJ) or Hotels in Labuan Bajo area",
+      "rute": [
+        "Day 1: Arrival, Kelor Island, & Manjarite Beach",
+        "Day 2: Padar Island, Pink Beach, Komodo Island, & Manta Point",
+        "Day 3: Mirror Cave, Souvenir hunting, & Airport Transfer"
+      ]
+    },
+    "2": {
+      "nama": "Wae Rebo Cultural Exploration",
+      "harga": "IDR 3,500,000",
+      "harga_dasar": 3500000,
+      "deskripsi": "Experience the unique lifestyle in the magical traditional village above the clouds.",
+      "fasilitas": ["Comfortable AC vehicle", "Professional local guide", "Village entrance fee", "Accommodation"],
+      "pickup": "Hotels in Labuan Bajo or Denge Village area",
+      "rute": [
+        "Day 1: Departure from Labuan Bajo to Denge Village",
+        "Day 2: Trekking to Wae Rebo Village, cultural interaction, & overnight stay",
+        "Day 3: Morning cultural activities & return to Labuan Bajo"
+      ]
+    },
+    "3": {
+      "nama": "Kelimutu Lake Beauty",
+      "harga": "IDR 3,500,000",
+      "harga_dasar": 3500000,
+      "deskripsi": "Witness the wonder of the three-colored Kelimutu lake from its summit.",
+      "fasilitas": ["Comfortable AC vehicle", "Professional local guide", "Entrance fee", "Mineral water"],
+      "pickup": "Ende Airport (ENE) or Ende City Hotels",
+      "rute": [
+        "Day 1: Arrival in Ende & transfer to Moni Village",
+        "Day 2: Sunrise trekking to Kelimutu Crater Lakes & return to Ende"
+      ]
+    }
+  },
+  "Testimonials": {
+    "title": "What Our Travelers Say",
+    "list": [
+      {
+        "name": "Sarah J. (Australia)",
+        "comment": "An unforgettable experience in Wae Rebo! Everything was perfectly organized.",
+        "image": "/images/sarah.jpg"
+      },
+      {
+        "name": "Thomas K. (Germany)",
+        "comment": "The guide was professional and very knowledgeable about local culture.",
+        "image": "/images/thomas.jpg"
+      }
+    ]
+  },
+  "AboutUs": {
+    "title": "About Floresta Tour",
+    "visionTitle": "Our Vision for Flores",
+    "visionDesc": "Floresta Tour was born from a deep love for the exotic beauty of Flores. We are committed to being the bridge between the wonders of Flores nature and travelers seeking an authentic, safe, and educational experience.",
+    "safetyTitle": "Prioritizing Safety & Community",
+    "safetyDesc": "As local natives, we are actively involved in public safety advocacy in the Manggarai Regency. We believe that good tourism is not just about the destination, but about creating a positive impact on the local economy and safeguarding the health and safety of our community.",
+    "valuesTitle": "Why Choose Us?",
+    "values": [
+      "Professional local guides who deeply understand the history and culture of every corner of Flores.",
+      "Strict safety procedures to ensure your peace of mind throughout your journey.",
+      "Direct support for the development of traditional village communities in Manggarai."
+    ],
+    "cta": "Ready to Explore Flores? Consult Your Plan Now!"
+  },
+  "Faq": {
+    "title": "Frequently Asked Questions",
+    "q1": "When is the best time to visit Labuan Bajo and Flores?",
+    "a1": "The best time is during the dry season, between April and October.",
+    "q2": "Can the tour packages be customized?",
+    "a2": "Of course! We are very flexible with your destination preferences.",
+    "q3": "What should I prepare before departure?",
+    "a3": "Make sure to bring sun protection, trekking clothes, and personal medication.",
+    "q4": "Does Floresta Tour provide airport pickup services?",
+    "a4": "Yes, all our tour packages include airport pickup and drop-off services.",
+    "q5": "What are the payment methods?",
+    "a5": "We require a 30% down payment for booking. The remaining balance should be paid no later than 7 days before departure via bank transfer or other agreed payment methods."
+  },
+ 
+  "Blog": {
+    "title": "Floresta Tour Blog",
+    "subtitle": "Stories, travel tips, and guides to exploring Flores.",
+    "readMore": "Read More",
+    "pesan_paket": "Book Tour Package",
+    "cta_text": "Ready for your own Wae Rebo adventure?",
+    "cta_button": "Book Your Tour Package Now",
+    "highlight_labels": {
+      "difficulty": "Difficulty",
+      "duration": "Duration",
+      "altitude": "Altitude",
+      "best_time": "Best Time"
+    },
+    "posts": [
+      {
+        "id": "1",
+        "title": "Packing Tips for Wae Rebo",
+        "date": "July 5, 2026",
+        "image": "/waerebo.jpg",
+        "highlights": {
+          "difficulty": "Moderate",
+          "duration": "2-3 Hours",
+          "altitude": "1,200m",
+          "best_time": "Dry Season"
+        },
+        "content": "Prepare for Your Trip to Wae Rebo with the Right Packing\r\nWae Rebo is one of the most iconic tourist destinations on Flores Island, East Nusa Tenggara. Known as the \"Village Above the Clouds\" due to its cool atmosphere and frequent misty surroundings, this traditional village sits at an altitude of approximately 1,200 meters above sea level.\r\n\r\nTo reach Wae Rebo, every traveler must trek for about 2\u20133 hours from Pos Denge through an uphill forest path. Therefore, bringing the right gear is essential to ensure your trip is comfortable, safe, and enjoyable.\r\n\r\n\n Here is a list of items you should bring for your trek to Wae Rebo:\n\n\r\n\r\n\n\n**1. Comfortable Backpack**.\n\n\r\nUse a 20\u201335 liter backpack with padded back support and shoulder straps. Avoid bringing suitcases, as the path is only accessible by foot.\r\n\r\n\n**2. Trekking or Hiking Shoes**.\r\n\nChoose shoes with anti-slip soles that provide ankle support. These are very helpful when trails are slippery during the rainy season.\r\n\r\n\n**3. Warm Jacket**\r\n\nTemperatures in Wae Rebo can drop to 10\u201318\u00B0C. Bring a fleece jacket, windbreaker, or a warm sweater.\r\n\r\n\n**4. Raincoat or Rain Gear**\r\n\nMountain weather is unpredictable. Always prepare a lightweight raincoat, a poncho, and a rain cover for your bag.\r\n\r\n\n**5. Sufficient Drinking Water**\r\n\nBring 1\u20132 liters of water in a reusable bottle to stay hydrated.\r\n\r\n\n**6. Energy Snacks**\r\n\n\nThe journey is physically demanding. Bring chocolate, energy bars, nuts, or bread to maintain your energy.\r\n\r\n\n**7. Change of Clothes**.\r\n\nUse sweat-wicking materials. Bring quick-dry shirts, trekking pants, and pajamas.\r\n\r\n\n**8. Personal Medications.**\r\n\nPrepare cold medicine, painkillers, bandages, antiseptic, allergy medication, and medicated oil.\r\n\r\n\n**9. Power Bank.**\r\n\nElectricity is limited. Bring a 10,000\u201320,000 mAh power bank to charge your devices.\r\n\r\n\n**10. Camera**\r\n\nDon't forget to bring a mirrorless\/DSLR camera, drone, and a small tripod to capture the Mbaru Niang traditional houses.\r\n\r\n\n**11. Cash.**\r\n\nThere are no ATMs or EDC machines. Bring enough cash for entrance fees, accommodation, food, and traditional donations.\r\n\r\n\n**12. Flashlight or Headlamp.**\r\n\nVery helpful if you arrive in the late afternoon or evening. A headlamp is recommended to keep your hands free.\r\n\r\n\n**13. Toiletries**\r\n\nBring soap, a toothbrush, toothpaste, a small towel, and wet wipes. Use them sparingly to preserve the environment.\r\n\r\n\n**14. Sunscreen and Hat.**\r\n\nThe sun can be intense even in the mountains. Use at least SPF 30 sunscreen, a hat, and sunglasses.\r\n\r\n\n**15. Personal Trash Bag.**\r\n\nYou are obligated to carry your own trash back down. Let's keep Wae Rebo beautiful and sustainable.\r\n\r\n\n\n**Additional Tips Before Trekking**\r\n\n✔. Start your journey in the morning or early afternoon to avoid trekking in the dark.\r\n\r\n✔. Do some warm-ups before walking.\r\n\r\n✔. Do not overpack.\r\n\r\n✔. Respect the local customs and culture.\r\n\r\n✔. Follow your local guide's instructions throughout the trip.\r\n\r\n✔. Prepare your physical condition a few days before departure.\r\n\r\n\n**Conclusion**\r\n\nTrekking to Wae Rebo requires stamina, but all the fatigue will pay off once you arrive at this stunning traditional village. If you want to explore Wae Rebo without the hassle of arranging transport or guides, [✔ Book now!! **Floresta Tour is ready to help you.**](/en/paket-wisata)\r\n\r\n\n**Enjoy your journey to the Village Above the Clouds!**"
+      },
+      {
+        "id": "2",
+        "title": "Manta Point Guide",
+        "date": "July 1, 2026",
+        "image": "/manta-pari.png",
+        "excerpt": "The best way to enjoy snorkeling with Manta Rays.",
+        "content": "# Manta Point Guide: Everything You Need to Know Before Swimming with Manta Rays\r\n\r\nFew experiences compare to the thrill of swimming alongside wild **Manta Rays** in the crystal-clear waters of **Labuan Bajo**. At **Manta Point**, you'll have the unique opportunity to observe these magnificent creatures gliding effortlessly through the ocean in their natural habitat.\r\n\r\nAs one of the highlights of **Komodo National Park**, Manta Point attracts travelers from around the world seeking unforgettable marine adventures. To ensure both your safety and the protection of this incredible ecosystem, we kindly ask all guests to follow these simple guidelines.\r\n\r\n\n## **Follow Your Guide at All Times**\r\n\r\n\nYour safety is our highest priority. Before entering the water, our professional local guides will provide a comprehensive safety briefing, including snorkeling techniques, sea conditions, and important instructions.\r\n\r\nPlease listen carefully and follow your guide throughout the excursion. Their knowledge of local currents and marine life ensures you enjoy the safest and best possible experience.\r\n\r\n\n## **Respect the Manta Rays.**\r\n\r\nManta Rays are gentle, protected marine animals. While they are naturally curious, they should never be touched, chased, or surrounded.\r\n\r\nPlease maintain a respectful distance and allow the manta rays to approach you naturally. Responsible wildlife encounters help preserve their natural behavior and protect this extraordinary species for future generations.\r\n\r\n\n## **Help Protect the Coral Reef**\r\n\r\n\nThe coral reefs surrounding Manta Point are among the richest marine ecosystems in Indonesia. Avoid standing on, touching, or collecting coral, shells, or any marine life.\r\n\r\nRemember, take only photographs and leave only bubbles.\r\n\r\n\n## **Use the Snorkeling Equipment Provided.**\r\n\r\n\nFor your comfort and safety, Floresta Tour provides clean, high-quality snorkeling equipment, including masks, snorkels, fins, and life jackets.\r\n\r\nBefore entering the water, make sure your equipment fits properly. If you need assistance, our guides will be happy to help.\r\n\r\n\n## **Put Safety First.**\r\n\r\n\nAlways snorkel within your comfort level and never swim away from your group. If sea conditions change or your guide signals you to return to the boat, please do so immediately.\r\n\r\nIf you're not a confident swimmer, wearing a life jacket is strongly recommended.\r\n\r\n## **Keep Our Oceans Clean.**\r\n\r\nThe ocean is home to manta rays, sea turtles, colorful reef fish, and countless other marine species.\r\n\r\nPlease help us protect this beautiful environment by taking all rubbish back to the boat and avoiding single-use plastics whenever possible.\r\n\r\nEvery small action makes a difference.\r\n\r\n\n## **Capture Memories, Not Disturbance.**\r\n\r\n\nFeel free to take photos and videos during your snorkeling adventure, but please avoid using flash photography or getting too close to marine wildlife.\r\n\r\nThe best wildlife encounters happen when nature is allowed to unfold naturally.\r\n\r\n## **Why Travel with Floresta Tour?**\r\n\r\n\nAt Floresta Tour, we believe every journey should be safe, memorable, and environmentally responsible.\r\n\r\nOur experienced local team is passionate about sharing the natural beauty of Labuan Bajo while promoting sustainable tourism and marine conservation. Whether you're joining us for your first snorkeling adventure or returning to explore Komodo National Park again, we're here to make your trip unforgettable.\r\n\r\n\n### **Your Adventure Starts Here.**\r\n\r\nSwimming with wild Manta Rays is more than just another tour\u2014it's a once-in-a-lifetime experience you'll remember forever.\r\n\r\nJoin Floresta Tour and discover the breathtaking underwater world of Labuan Bajo, where unforgettable memories and extraordinary marine encounters await.\r\n\r\n**[Book your Manta Point adventure today and experience one of Indonesia's most spectacular snorkeling destinations. We look forward to welcoming you on board!](/en/paket-wisata)**\r\n"
+      }
+    ]
+  }
+}
+

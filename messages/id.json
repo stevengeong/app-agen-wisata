@@ -1,0 +1,182 @@
+{
+  "Home": {
+    "heroTitle": "Jelajahi Pulau Flores",
+    "title1": "Jelajahi Magisnya",
+    "title2": "Alam Flores",
+    "subtitle": "Dari pesona purba Komodo di Labuan Bajo hingga desa adat di atas awan Wae Rebo. Kami merancang perjalanan impian Anda dengan sempurna.",
+    "buttonView": "Lihat Pilihan Paket",
+    "buttonConsult": "Konsultasi Gratis (WA)",
+    "whyTitle": "Mengapa Memilih Agen Wisata Kami?",
+    "whySubtitle": "Kami berkomitmen memberikan kenyamanan dan pengalaman liburan yang tidak terlupakan.",
+    "feat1Title": "Aman & Terpercaya",
+    "feat1Desc": "Legalitas lengkap dan pemandu lokal berpengalaman asli Flores.",
+    "feat2Title": "Harga Terbaik",
+    "feat2Desc": "Fasilitas premium dengan penawaran harga yang sangat kompetitif.",
+    "feat3Title": "Fasilitas Bintang 5",
+    "feat3Desc": "Armada kapal Labuan Bajo dan penginapan terbaik pilihan kami."
+  },
+  "Navbar": { 
+    "home": "Beranda", 
+    "about": "Tentang Kami", 
+    "packages": "Paket Wisata",
+    "blog": "Blog",
+    "Blog": {
+    "title": "Blog Floresta Tour"
+    }
+  },
+  "Footer": {
+    "agencyName": "Floresta Tour",
+    "home": "Beranda",
+    "packages": "Paket Wisata",
+    "terms": "Syarat & Ketentuan"
+  },
+  "Packages": {
+    "title": "Pilihan Paket Wisata Menarik",
+    "subtitle": "Jelajahi destinasi impian Anda dengan layanan terbaik kami.",
+    "detail": "Lihat Detail"
+  },
+  "PackagesDetail": {
+    "deskripsi_label": "Deskripsi",
+    "fasilitas_label": "Fasilitas Termasuk",
+    "rute_label": "Rute Perjalanan",
+    "pickup_label": "Titik Penjemputan",
+    "harga_label": "Harga Mulai Dari",
+    "tombol_pesan": "Pesan via WhatsApp",
+    "nama_label": "Nama Anda",
+    "placeholder_nama": "Masukkan nama Anda",
+    "negara_label": "Negara Asal",
+    "placeholder_negara": "Masukkan negara asal Anda",
+    "pesan_wa_label_negara": "*Negara Asal:*",
+    "error_pesan": "Mohon isi nama dan negara asal Anda terlebih dahulu!",
+    "pesan_wa": "Halo Floresta Tour, saya %nama% ingin booking paket wisata: %paket%. Harga: %harga%. Apakah masih tersedia?",
+    "total_harga_label": "Total Harga",
+    "jumlah_orang_label": "Jumlah Orang",
+    "label_jumlah": "Jumlah Orang",
+    "label_total": "Total Biaya",
+
+    "1": {
+      "nama": "Wisata Labuan Bajo 3H2M",
+      "harga": "IDR 3,500,000",
+      "harga_dasar": 3500000,
+      "deskripsi": "Nikmati keindahan Pulau Padar, bertemu Komodo, dan snorkeling di Pantai Pink.",
+      "fasilitas": ["Kapal wisata premium", "Pemandu lokal profesional", "Peralatan snorkeling", "Makan & Minum"],
+      "pickup": "Bandara Komodo (LBJ) atau Hotel di area Labuan Bajo",
+      "rute": [
+        "Hari 1: Kedatangan, Pulau Kelor, & Pantai Manjarite",
+        "Hari 2: Pulau Padar, Pantai Pink, Pulau Komodo, & Manta Point",
+        "Hari 3: Goa Batu Cermin, Belanja Oleh-oleh, & Transfer Bandara"
+      ]
+    },
+    "2": {
+      "nama": "Eksplorasi Budaya Wae Rebo",
+      "harga": "IDR 3,500,000",
+      "harga_dasar": 3500000,
+      "deskripsi": "Rasakan gaya hidup unik di desa adat yang magis di atas awan.",
+      "fasilitas": ["Kendaraan AC nyaman", "Pemandu lokal profesional", "Tiket masuk desa", "Penginapan"],
+      "pickup": "Hotel di Labuan Bajo atau area Desa Denge",
+      "rute": [
+        "Hari 1: Keberangkatan dari Labuan Bajo ke Desa Denge",
+        "Hari 2: Trekking ke Desa Wae Rebo, interaksi budaya, & menginap",
+        "Hari 3: Aktivitas budaya pagi & kembali ke Labuan Bajo"
+      ]
+    },
+    "3": {
+      "nama": "Keindahan Danau Kelimutu",
+      "harga": "IDR 3,500,000",
+      "harga_dasar": 3500000,
+      "deskripsi": "Saksikan keajaiban danau tiga warna Kelimutu dari puncaknya.",
+      "fasilitas": ["Kendaraan AC nyaman", "Pemandu lokal profesional", "Tiket masuk", "Air mineral"],
+      "pickup": "Bandara Komodo (LBJ) atau Hotel di area Labuan Bajo",
+      "rute": [
+        "Hari 1: Tiba Labuan Bajo dan berangkat ke Ende",
+        "Hari 2: Trekking sunrise ke Danau Kelimutu & kembali ke Ende"
+      ]
+    }
+  },
+  "Testimonials": {
+    "title": "Apa Kata Wisatawan Kami",
+    "list": [
+      {
+        "name": "Sarah J. (Australia)",
+        "comment": "Pengalaman yang tak terlupakan di Wae Rebo! Semuanya terorganisir dengan sempurna.",
+        "image": "/images/sarah.jpg"
+      },
+      {
+        "name": "Thomas K. (Jerman)",
+        "comment": "Pemandunya profesional dan sangat paham tentang budaya lokal.",
+        "image": "/images/thomas.jpg"
+      }
+    ]
+  },
+  "AboutUs": {
+  "title": "Tentang Floresta Tour",
+  "visionTitle": "Visi Kami untuk Flores",
+  "visionDesc": "Floresta Tour lahir dari kecintaan mendalam terhadap keindahan Flores yang eksotis. Kami berkomitmen untuk menjadi jembatan antara keajaiban alam Flores dan wisatawan yang mencari pengalaman otentik, aman, dan edukatif.",
+  "safetyTitle": "Prioritas Keselamatan & Komunitas",
+  "safetyDesc": "Sebagai putra daerah, kami secara aktif terlibat dalam advokasi keselamatan publik di Kabupaten Manggarai. Kami percaya bahwa pariwisata yang baik bukan hanya tentang destinasi, tetapi tentang memberikan dampak positif bagi ekonomi lokal serta menjaga kesehatan dan keselamatan masyarakat.",
+  "valuesTitle": "Mengapa Kami Berbeda?",
+  "values": [
+    "Pemandu lokal profesional yang memahami sejarah dan budaya setiap sudut Flores.",
+    "Prosedur keamanan yang ketat demi ketenangan pikiran Anda selama berwisata.",
+    "Dukungan langsung bagi pengembangan komunitas desa adat di Manggarai."
+  ],
+  "cta": "Siap Menjelajah Flores? Konsultasikan Rencana Anda Sekarang!"
+},
+
+  "Faq": {
+    "title": "Pertanyaan Umum",
+    "q1": "Kapan waktu terbaik untuk berkunjung ke Labuan Bajo dan Flores?",
+    "a1": "Waktu terbaik adalah saat musim kemarau, yaitu antara bulan April hingga Oktober.",
+    "q2": "Apakah paket wisata Floresta Tour bisa dikustomisasi?",
+    "a2": "Tentu saja! Kami sangat fleksibel dengan permintaan destinasi Anda.",
+    "q3": "Apa saja yang harus disiapkan sebelum keberangkatan?",
+    "a3": "Pastikan membawa perlindungan matahari, pakaian trekking, dan obat-obatan pribadi.",
+    "q4": "Apakah Floresta Tour menyediakan layanan penjemputan di bandara?",
+    "a4": "Ya, setiap paket wisata kami sudah termasuk layanan penjemputan dan pengantaran.",
+    "q5": "Bagaimana metode pembayarannya?",
+    "a5": "Kami menerapkan sistem DP (Down Payment) sebesar 30% untuk booking, dan pelunasan dilakukan maksimal 7 hari sebelum tanggal keberangkatan melalui transfer bank atau metode pembayaran yang disepakati."
+  },
+  
+
+  "Blog": {
+    "title": "Blog Floresta Tour",
+    "subtitle": "Cerita, tips perjalanan, dan panduan menjelajahi Flores.",
+    "readMore": "Baca Selengkapnya",
+    "pesan_paket": "Pesan Paket Wisata",
+    "cta_text": "Siap untuk petualangan Wae Rebo Anda sendiri?",
+    "cta_button": "Pesan Paket Wisata Anda Sekarang",
+    "highlight_labels": {
+      "difficulty": "Tingkat Kesulitan",
+      "duration": "Durasi",
+      "altitude": "Ketinggian",
+      "best_time": "Waktu Terbaik"
+    },
+    "posts": [
+      {
+        "id": "1",
+        "title": "Tips Packing ke Wae Rebo",
+        "date": "5 Juli 2026",
+        "image": "/waerebo.jpg",
+        "highlights": {
+          "difficulty": "Sedang",
+          "duration": "2-3 Jam",
+          "altitude": "1.200m",
+          "best_time": "Musim Kemarau"
+        },
+        "content": "Persiapkan Perjalanan Anda Menuju Wae Rebo dengan Packing yang Tepat\r\n\r\nWae Rebo merupakan salah satu destinasi wisata paling ikonik di Pulau Flores, Nusa Tenggara Timur. \n\nDesa adat yang berada di ketinggian sekitar 1.200 meter di atas permukaan laut ini dikenal sebagai \\\"DESA DIATAS AWAN\\\" karena suasananya yang sejuk dan sering diselimuti kabut.\r\n\r\nUntuk mencapai Wae Rebo, setiap wisatawan harus melakukan trekking sekitar 2\u20133 jam dari Pos Denge melewati jalur hutan yang menanjak. \n\nOleh karena itu, membawa perlengkapan yang tepat sangat penting agar perjalanan tetap nyaman, aman, dan menyenangkan.\r\n\r\nBerikut adalah daftar barang yang sebaiknya Anda bawa saat trekking menuju Wae Rebo:\r\n\r\n1. **1. Tas Ransel yang Nyaman.**\r\n\nGunakan tas berukuran 20\u201335 liter dengan bantalan punggung yang empuk. Hindari membawa koper karena jalur hanya bisa dilalui dengan berjalan kaki.\r\n\r\n2. **2. Sepatu Trekking atau Sepatu Gunung.**\r\n\nPilih sepatu dengan sol anti selip yang menopang pergelangan kaki. Sangat membantu saat jalur licin di musim hujan.\r\n\r\n3. **3. Jaket Hangat.**\r\n\nSuhu di Wae Rebo bisa mencapai 10\u201318\u00B0C. Bawa jaket *fleece*, *windproof*, atau *sweater* hangat.\r\n\r\n4. **4. Jas Hujan atau Raincoat.**\r\n\nCuaca pegunungan sulit diprediksi. Selalu siapkan jas hujan ringan, ponco, dan *cover rain* untuk tas.\r\n\r\n5. **5. Air Minum yang Cukup.**\r\n\nBawa 1\u20132 liter air dalam botol minum yang dapat digunakan kembali (*reusable bottle*).\r\n\r\n6. **6. Camilan Berenergi.**\r\n\nPerjalanan menguras tenaga. Bawa cokelat, *energy bar*, kacang-kacangan, atau roti untuk menjaga energi.\r\n\r\n7. **7. Pakaian Ganti.**\r\n\nGunakan bahan yang mudah menyerap keringat. Bawa kaos cepat kering, celana trekking, dan pakaian tidur.\r\n\r\n8. **8. Obat-obatan Pribadi.**\r\n\nSiapkan obat masuk angin, sakit kepala, plester luka, antiseptik, alergi, dan minyak angin.\r\n\r\n9. **9. Power Bank.**\r\n\nListrik terbatas. Bawa power bank berkapasitas 10.000\u201320.000 mAh untuk mengisi daya perangkat Anda.\r\n\r\n10. **10.Kamera.**\r\n\nJangan lupa bawa kamera mirrorless\/DSLR, drone, dan tripod kecil untuk mengabadikan rumah adat Mbaru Niang.\r\n\r\n11. **11. Uang Tunai.**\r\nTidak ada ATM\/EDC. Bawa uang tunai untuk biaya tiket masuk, penginapan, makanan, dan donasi adat.\r\n\r\n12. **12. Senter atau Headlamp.**\r\n\nSangat membantu jika tiba sore atau malam hari. *Headlamp* lebih disarankan agar tangan tetap bebas.\r\n\r\n13. **13. Perlengkapan Mandi.**\r\n\nBawa sabun, sikat gigi, pasta gigi, handuk kecil, dan tisu basah. Gunakan seperlunya untuk menjaga kelestarian lingkungan.\r\n\r\n14. **14. Sunscreen dan Topi**\r\n\nSinar matahari tetap terik meski di pegunungan. Gunakan SPF 30, topi, dan kacamata hitam.\r\n\r\n15. **15. Kantong Sampah Pribadi**\r\n\nWajib membawa sampah pribadi kembali turun. Mari jaga keindahan Wae Rebo tetap lestari.\r\n\r\n---\r\n\r\n## **Tips Tambahan Sebelum Trekking.**\r\n\n✔. Mulailah perjalanan pada pagi atau siang hari agar tidak kemalaman.\r\n\n✔. Lakukan pemanasan sebelum berjalan.\r\n\n✔. Jangan membawa barang berlebihan.\r\n\n✔. Hormati adat dan budaya masyarakat lokal.\r\n\n✔. Ikuti arahan pemandu selama perjalanan.\r\n\n✔. Siapkan kondisi fisik beberapa hari sebelum keberangkatan.\r\n\r\n## **Penutup**\r\nTrekking menuju Wae Rebo memang membutuhkan tenaga, tetapi semua rasa lelah akan terbayar ketika Anda tiba di desa adat yang menakjubkan ini. Jika Anda ingin menjelajahi Wae Rebo tanpa repot mengatur transportasi atau pemandu, pesan sekarang!! [**Floresta Tour**](/paket-wisata) siap membantu Anda.\r\n\r\n*Selamat menikmati perjalanan menuju Desa di Atas Awan!*"
+      },
+      {
+        "id": "2",
+        "title": "Panduan Manta Point",
+        "date": "1 Juli 2026",
+        "image": "/manta-pari.png",
+        "excerpt": "Cara terbaik untuk menikmati snorkeling dengan Pari Manta.",
+        "content": "Panduan Manta Point: Tips Snorkeling Aman Bersama Pari Manta di Labuan Bajo\r\n\r\nManta Point adalah salah satu destinasi snorkeling paling terkenal di Labuan Bajo yang selalu berhasil memikat hati para wisatawan. Tempat ini dikenal sebagai lokasi terbaik untuk melihat Pari Manta berenang bebas di perairan alami mereka. Dengan kejernihan air laut yang memanjakan mata, suasana bawah laut yang tenang, serta kesempatan langka untuk menyaksikan satwa laut berukuran besar namun anggun ini dari dekat, Manta Point menjadi pengalaman yang tidak hanya indah, tetapi juga berkesan bagi siapa pun yang mencintai petualangan laut.\r\n\r\nBagi banyak wisatawan, bertemu Pari Manta secara langsung adalah momen istimewa yang sulit dilupakan. Namun, untuk menikmati pengalaman tersebut dengan aman dan tetap menjaga kelestarian alam, setiap pengunjung perlu memahami etika snorkeling yang benar. Floresta Tour selalu mengutamakan kenyamanan, keselamatan, dan tanggung jawab terhadap lingkungan, sehingga kami mengajak seluruh peserta untuk mengikuti panduan berikut sebelum dan selama aktivitas berlangsung.\r\n\r\n1. **1. Dengarkan Arahan Pemandu Lokal**\n\n\r\n\r\nSebelum memasuki air, pemandu kami akan memberikan briefing mengenai kondisi lokasi, teknik snorkeling, serta prosedur keselamatan. Selalu ikuti instruksi pemandu selama kegiatan berlangsung agar perjalanan Anda berjalan dengan aman.\r\n\r\n\n2. **2. Jangan Menyentuh Pari Manta**\r\n\r\n\nPari Manta merupakan satwa laut yang dilindungi dan sangat sensitif terhadap gangguan manusia. Hindari menyentuh, mengejar, atau menghalangi jalur renangnya. Menjaga jarak yang aman memungkinkan Pari Manta tetap berperilaku alami dan memberi Anda kesempatan menikmati keindahannya tanpa mengganggu habitatnya.\r\n\r\n\n3. **3. Lindungi Terumbu Karang.**\r\n\r\n\nTerumbu karang adalah rumah bagi ribuan spesies laut. Hindari menginjak, menyentuh, atau mengambil karang maupun biota laut lainnya. Dengan menjaga ekosistem laut, kita turut melestarikan keindahan Manta Point untuk generasi mendatang.\r\n\r\n\n4. **4. Gunakan Peralatan Snorkeling yang Berkualitas.**\r\n\r\n\nFloresta Tour menyediakan masker, snorkel, pelampung, dan perlengkapan snorkeling yang telah diperiksa kebersihan serta kelayakannya. Pastikan seluruh peralatan terpasang dengan baik sebelum memasuki air. Jika merasa kurang nyaman, segera informasikan kepada pemandu kami.\r\n\r\n\n5. **5. Utamakan Keselamatan.**\r\n\r\n\nGunakan pelampung apabila diperlukan dan jangan memaksakan diri berenang terlalu jauh. Apabila kondisi ombak atau arus berubah, ikuti arahan pemandu untuk kembali ke kapal. Keselamatan seluruh peserta selalu menjadi prioritas utama.\r\n\r\n\n6. **6. Jangan Membuang Sampah ke Laut.**\r\n\r\n\nBawalah kembali seluruh sampah Anda ke kapal. Laut yang bersih merupakan habitat yang sehat bagi Pari Manta, penyu, ikan tropis, dan berbagai kehidupan laut lainnya.\r\n\r\n\n7. **7. Abadikan Momen dengan Bijak.**\r\n\r\n\nMengambil foto atau video di bawah air tentu menjadi pengalaman yang menyenangkan. Namun, hindari penggunaan flash secara berlebihan dan jangan terlalu mendekati satwa laut hanya demi mendapatkan gambar terbaik.\r\n\r\n\n**Mengapa Memilih Floresta Tour?**\r\n\r\n\nBersama Floresta Tour, Anda akan menikmati perjalanan yang aman, nyaman, dan dipandu oleh tim berpengalaman yang mengenal setiap destinasi wisata di Labuan Bajo. Kami berkomitmen memberikan pengalaman wisata terbaik sekaligus mendukung pelestarian alam dan kehidupan bawah laut.\r\n\r\n\n**Siap Bertemu Pari Manta?**\r\n\r\n\nJadikan liburan Anda di Labuan Bajo sebagai pengalaman yang tak terlupakan. Rasakan sensasi snorkeling di Manta Point bersama Pari Manta yang megah, menikmati keindahan laut Flores, serta menjelajahi destinasi eksotis lainnya bersama Floresta Tour.\r\n\r\n\n**[Pesan perjalanan Anda sekarang dan nikmati petualangan bawah laut yang aman, nyaman, dan penuh kenangan!](/id/paket-wisata)**",
+      "cta_text": "Siap untuk petualangan ?"
+      }
+    ]
+  }
+}
+  
+
+
